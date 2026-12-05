@@ -1,3 +1,9 @@
+> [!NOTE]
+> **Nota sobre Crédito Institucional e Fomento:** A presença do logotipo do **CNPq** neste projeto atende a uma solicitação da idealizadora.
+>
+> **Esclarece-se, para fins de transparência acadêmica, que o desenvolvimento técnico e  a arquitetura de dados foram realizados de forma independente pela aluna responsável, a qual não possui bolsa de pesquisa, auxílio financeiro ou fomento direto por parte da referida agência ou de outras instituições.**
+
+
 # projeto-hemodepressao\
 **Projeto HemoDepressão — Protótipo de Software**\
 **Software desenvolvido para fins acadêmicos e institucionais, sem registro formal de patente ou licença comercial vinculada.**\
