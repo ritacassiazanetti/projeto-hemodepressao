@@ -66,9 +66,9 @@ Pontuação Total: 37
  
 | Nome do Campo | Tipo do Campo | Obrigatório | Descrição Funcional |
 | :--- | :--- | :--- | :--- |
-| `ID` | 	Número (Auto-incremental) | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
-| `Titulo` | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
-| `ChavePaciente` | Texto | Não | Armazena a chave única composta pelo nome completo do paciente e data de nascimento. |
+| `ID` | 	Número (Auto-incremental) | Sim | Chave primária (PK) gerada automaticamente pelo SharePoint para identificar cada avaliação. |
+| `Titulo` | Texto | Sim | Armazena o nome do instrumento de avaliação ( Inventário de Autoavaliação de Depressão para Pacientes em Hemodiálise ). |
+| `ChavePaciente` | Texto | Não | Identificador único (FK) utilizado para vincular múltiplas avaliações ao mesmo paciente. |
 | `NomePaciente` | Texto | Sim | Armazena o nome completo do paciente. |
 | `DataNascimento` | Data e Hora | Sim | Armazena a data de nascimento do paciente. |
 | `Sexo` | Texto | Não* | Armazena o sexo biológico do paciente. |
