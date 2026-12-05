@@ -74,15 +74,15 @@ Pontuação Total: 37
 | **Sexo** | Texto | Não* | Armazena o sexo biológico do paciente. |
 | **DataAvaliacao** | Data e Hora | Sim | Armazena a data da avaliação. |
 | **Pergunta1** | Texto | Sim | Armazena a descrição da Pergunta 1. |
-| **ValorP1** (`Resposta1`) | Número | Sim | Armazena a pontuação da Pergunta 1. |
+| **Resposta1** | Número | Sim | Armazena a pontuação da Pergunta 1. |
 | **Pergunta2** | Texto | Sim | Armazena a descrição da Pergunta 2. |
-| **ValorP2** (`Resposta2`) | Número | Sim | Armazena a pontuação da Pergunta 2. |
+| **Resposta2** | Número | Sim | Armazena a pontuação da Pergunta 2. |
 | **Pergunta3** | Texto | Sim | Armazena a descrição da Pergunta 3. |
-| **ValorP3** (`Resposta3`) | Número | Sim | Armazena a pontuação da Pergunta 3. |
+| **Resposta3** | Número | Sim | Armazena a pontuação da Pergunta 3. |
 | **Pergunta4** | Texto | Sim | Armazena a descrição da Pergunta 4. |
-| **ValorP4** (`Resposta4`) | Número | Sim | Armazena a pontuação da Pergunta 4. |
+| **Resposta4** | Número | Sim | Armazena a pontuação da Pergunta 4. |
 | **Pergunta5** | Texto | Sim | Armazena a descrição da Pergunta 5. |
-| **ValorP5** (`Resposta5`) | Número | Sim | Armazena a pontuação da Pergunta 5. |
+| **Resposta5** | Número | Sim | Armazena a pontuação da Pergunta 5. |
 | **Pergunta6** | Texto | Sim | Armazena a descrição da Pergunta 6. |
 | **Resposta6** | Número | Sim | Armazena a pontuação da Pergunta 6. |
 | **Pergunta7** | Texto | Sim | Armazena a descrição da Pergunta 7. |
