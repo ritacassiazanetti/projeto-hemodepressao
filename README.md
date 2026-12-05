@@ -64,7 +64,7 @@ Pontuação Total: 37
 
 
  
-| Nome do Campo |  `Tipo do Campo`  | Obrigatório | Descrição Funcional |
+| Nome do Campo | `Tipo do Campo` | Obrigatório | Descrição Funcional |
 | :--- | :--- | :--- | :--- |
 | **ID** | Contador | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
 | **Titulo** | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
