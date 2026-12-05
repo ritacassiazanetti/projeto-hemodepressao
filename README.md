@@ -111,7 +111,7 @@ Pontuação Total: 37
 | `Resposta18` | Número | Sim | Armazena a pontuação da Pergunta 18. |
 | `HoraAvaliacaoI` | Data e Hora | Não | Armazena a hora inicial da avaliação. |
 | `HoraAvaliacaoF` | Data e Hora | Não | Armazena a hora final da avaliação (padrão: `[hoje]`). |
-| `PontuacaoTotal` | Texto | Sim | Armazena o escore total da avaliação. |
+| `PontuacaoTotal` | Número | Sim | Armazena o escore total da avaliação. |
 | `Modificado` | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora da última alteração do registro. |
 | `Criado` | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora de criação do registro. |
 | `Criado por` | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que criou o registro. |
