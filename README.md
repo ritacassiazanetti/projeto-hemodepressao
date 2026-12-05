@@ -66,7 +66,7 @@ Pontuação Total: 37
  
 | Nome do Campo | Tipo do Campo | Obrigatório | Descrição Funcional |
 | :--- | :--- | :--- | :--- |
-| `ID` | Contador | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
+| `ID` | 	Número (Auto-incremental) | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
 | `Titulo` | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
 | `ChavePaciente` | Texto | Não | Armazena a chave única composta pelo nome completo do paciente e data de nascimento. |
 | `NomePaciente` | Texto | Sim | Armazena o nome completo do paciente. |
