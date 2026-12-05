@@ -30,7 +30,7 @@
 <details>
 <summary><strong>📋 Clique aqui para visualizar a estrutura completa do e-mail </strong></summary>
 
-**Título do e-mail:**  Autoavaliação de Ansiedade em Hemodiálise\
+**Título do e-mail:**  Autoavaliação de Depressão em Hemodiálise\
 (Abaixo, corpo do e-mail)
 
 Olá, segue Avaliação Final do Paciente: Nome do Paciente
@@ -58,7 +58,7 @@ Pontuação Total: 37
 
 </details>
 
-**Abaixo, estrutura do banco de dados sharepoints denominado: HemoAvaliacaoAnsiedade**
+**Abaixo, estrutura do banco de dados sharepoints denominado: HemoAvaliacaoDepressao**
 <details>
 <summary><strong>📋 Clique aqui para visualizar a estrutura completa de campos do SharePoint (47 colunas)</strong></summary>
 
