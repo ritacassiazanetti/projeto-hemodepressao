@@ -64,58 +64,59 @@ Pontuação Total: 37
 
 
  
-| Nome do Campo | `Tipo do Campo` | Obrigatório | Descrição Funcional |
+| Nome do Campo | Tipo do Campo | Obrigatório | Descrição Funcional |
 | :--- | :--- | :--- | :--- |
-| **ID** | Contador | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
-| **Titulo** | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
-| **ChavePaciente** | Texto | Não | Armazena a chave única composta pelo nome completo do paciente e data de nascimento. |
-| **NomePaciente** | Texto | Sim | Armazena o nome completo do paciente. |
-| **DataNascimento** | Data e Hora | Sim | Armazena a data de nascimento do paciente. |
-| **Sexo** | Texto | Não* | Armazena o sexo biológico do paciente. |
-| **DataAvaliacao** | Data e Hora | Sim | Armazena a data da avaliação. |
-| **Pergunta1** | Texto | Sim | Armazena a descrição da Pergunta 1. |
-| **Resposta1** | Número | Sim | Armazena a pontuação da Pergunta 1. |
-| **Pergunta2** | Texto | Sim | Armazena a descrição da Pergunta 2. |
-| **Resposta2** | Número | Sim | Armazena a pontuação da Pergunta 2. |
-| **Pergunta3** | Texto | Sim | Armazena a descrição da Pergunta 3. |
-| **Resposta3** | Número | Sim | Armazena a pontuação da Pergunta 3. |
-| **Pergunta4** | Texto | Sim | Armazena a descrição da Pergunta 4. |
-| **Resposta4** | Número | Sim | Armazena a pontuação da Pergunta 4. |
-| **Pergunta5** | Texto | Sim | Armazena a descrição da Pergunta 5. |
-| **Resposta5** | Número | Sim | Armazena a pontuação da Pergunta 5. |
-| **Pergunta6** | Texto | Sim | Armazena a descrição da Pergunta 6. |
-| **Resposta6** | Número | Sim | Armazena a pontuação da Pergunta 6. |
-| **Pergunta7** | Texto | Sim | Armazena a descrição da Pergunta 7. |
-| **Resposta7** | Texto | Sim | Armazena a pontuação da Pergunta 7. |
-| **Pergunta8** | Texto | Sim | Armazena a descrição da Pergunta 8. |
-| **Resposta8** | Número | Sim | Armazena a pontuação da Pergunta 8. |
-| **Pergunta9** | Texto | Sim | Armazena a descrição da Pergunta 9. |
-| **Resposta9** | Número | Sim | Armazena a pontuação da Pergunta 9. |
-| **Pergunta10** | Texto | Sim | Armazena a descrição da Pergunta 10. |
-| **Resposta10** | Número | Sim | Armazena a pontuação da Pergunta 10. |
-| **Pergunta11** | Texto | Sim | Armazena a descrição da Pergunta 11. |
-| **Resposta11** | Número | Sim | Armazena a pontuação da Pergunta 11. |
-| **Pergunta12** | Texto | Sim | Armazena a descrição da Pergunta 12. |
-| **Resposta12** | Número | Sim | Armazena a pontuação da Pergunta 12. |
-| **Pergunta13** | Texto | Sim | Armazena a descrição da Pergunta 13. |
-| **Resposta13** | Número | Sim | Armazena a pontuação da Pergunta 13. |
-| **Pergunta14** | Texto | Sim | Armazena a descrição da Pergunta 14. |
-| **Resposta14** | Número | Sim | Armazena a pontuação da Pergunta 14. |
-| **Pergunta15** | Texto | Sim | Armazena a descrição da Pergunta 15. |
-| **Resposta15** | Número | Sim | Armazena a pontuação da Pergunta 15. |
-| **Pergunta16** | Texto | Sim | Armazena a descrição da Pergunta 16. |
-| **Resposta16** | Número | Sim | Armazena a pontuação da Pergunta 16. |
-| **Pergunta17** | Texto | Sim | Armazena a descrição da Pergunta 17. |
-| **Resposta17** | Número | Sim | Armazena a pontuação da Pergunta 17. |
-| **Pergunta18** | Texto | Sim | Armazena a descrição da Pergunta 18. |
-| **Resposta18** | Número | Sim | Armazena a pontuação da Pergunta 18. |
-| **HoraAvaliacaoI** | Data e Hora | Não | Armazena a hora inicial da avaliação. |
-| **HoraAvaliacaoF** | Data e Hora | Não | Armazena a hora final da avaliação (padrão: `[hoje]`). |
-| **PontuacaoTotal** | Texto | Sim | Armazena o escore total da avaliação. |
-| **Modificado** | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora da última alteração do registro. |
-| **Criado** | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora de criação do registro. |
-| **Criado por** | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que criou o registro. |
-| **Modificado por** | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que realizou a última edição. |
+| `ID` | Contador | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
+| `Titulo` | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
+| `ChavePaciente` | Texto | Não | Armazena a chave única composta pelo nome completo do paciente e data de nascimento. |
+| `NomePaciente` | Texto | Sim | Armazena o nome completo do paciente. |
+| `DataNascimento` | Data e Hora | Sim | Armazena a data de nascimento do paciente. |
+| `Sexo` | Texto | Não* | Armazena o sexo biológico do paciente. |
+| `DataAvaliacao` | Data e Hora | Sim | Armazena a data da avaliação. |
+| `Pergunta1` | Texto | Sim | Armazena a descrição da Pergunta 1. |
+| `Resposta1` | Número | Sim | Armazena a pontuação da Pergunta 1. |
+| `Pergunta2` | Texto | Sim | Armazena a descrição da Pergunta 2. |
+| `Resposta2` | Número | Sim | Armazena a pontuação da Pergunta 2. |
+| `Pergunta3` | Texto | Sim | Armazena a descrição da Pergunta 3. |
+| `Resposta3` | Número | Sim | Armazena a pontuação da Pergunta 3. |
+| `Pergunta4` | Texto | Sim | Armazena a descrição da Pergunta 4. |
+| `Resposta4` | Número | Sim | Armazena a pontuação da Pergunta 4. |
+| `Pergunta5` | Texto | Sim | Armazena a descrição da Pergunta 5. |
+| `Resposta5` | Número | Sim | Armazena a pontuação da Pergunta 5. |
+| `Pergunta6` | Texto | Sim | Armazena a descrição da Pergunta 6. |
+| `Resposta6` | Número | Sim | Armazena a pontuação da Pergunta 6. |
+| `Pergunta7` | Texto | Sim | Armazena a descrição da Pergunta 7. |
+| `Resposta7` | Texto | Sim | Armazena a pontuação da Pergunta 7. |
+| `Pergunta8` | Texto | Sim | Armazena a descrição da Pergunta 8. |
+| `Resposta8` | Número | Sim | Armazena a pontuação da Pergunta 8. |
+| `Pergunta9` | Texto | Sim | Armazena a descrição da Pergunta 9. |
+| `Resposta9` | Número | Sim | Armazena a pontuação da Pergunta 9. |
+| `Pergunta10` | Texto | Sim | Armazena a descrição da Pergunta 10. |
+| `Resposta10` | Número | Sim | Armazena a pontuação da Pergunta 10. |
+| `Pergunta11` | Texto | Sim | Armazena a descrição da Pergunta 11. |
+| `Resposta11` | Número | Sim | Armazena a pontuação da Pergunta 11. |
+| `Pergunta12` | Texto | Sim | Armazena a descrição da Pergunta 12. |
+| `Resposta12` | Número | Sim | Armazena a pontuação da Pergunta 12. |
+| `Pergunta13` | Texto | Sim | Armazena a descrição da Pergunta 13. |
+| `Resposta13` | Número | Sim | Armazena a pontuação da Pergunta 13. |
+| `Pergunta14` | Texto | Sim | Armazena a descrição da Pergunta 14. |
+| `Resposta14` | Número | Sim | Armazena a pontuação da Pergunta 14. |
+| `Pergunta15` | Texto | Sim | Armazena a descrição da Pergunta 15. |
+| `Resposta15` | Número | Sim | Armazena a pontuação da Pergunta 15. |
+| `Pergunta16` | Texto | Sim | Armazena a descrição da Pergunta 16. |
+| `Resposta16` | Número | Sim | Armazena a pontuação da Pergunta 16. |
+| `Pergunta17` | Texto | Sim | Armazena a descrição da Pergunta 17. |
+| `Resposta17` | Número | Sim | Armazena a pontuação da Pergunta 17. |
+| `Pergunta18` | Texto | Sim | Armazena a descrição da Pergunta 18. |
+| `Resposta18` | Número | Sim | Armazena a pontuação da Pergunta 18. |
+| `HoraAvaliacaoI` | Data e Hora | Não | Armazena a hora inicial da avaliação. |
+| `HoraAvaliacaoF` | Data e Hora | Não | Armazena a hora final da avaliação (padrão: `[hoje]`). |
+| `PontuacaoTotal` | Texto | Sim | Armazena o escore total da avaliação. |
+| `Modificado` | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora da última alteração do registro. |
+| `Criado` | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora de criação do registro. |
+| `Criado por` | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que criou o registro. |
+| `Modificado por` | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que realizou a última edição. |
+
 
 
 
