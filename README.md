@@ -67,7 +67,7 @@ Pontuação Total: 37
 | Nome do Campo | Tipo do Campo | Obrigatória | Descrição Funcional |
 | :--- | :--- | :--- | :--- |
 | **ID** | Contador | Não (Auto) | Identificador único numérico gerado automaticamente pelo SharePoint. |
-| **Titulo** (`Title`) | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
+| **Titulo** | Texto | Sim | Identifica o nome do instrumento de avaliação (Chave Primária). |
 | **ChavePaciente** | Texto | Não | Armazena a chave única composta pelo nome completo do paciente e data de nascimento. |
 | **NomePaciente** | Texto | Sim | Armazena o nome completo do paciente. |
 | **DataNascimento** | Data e Hora | Sim | Armazena a data de nascimento do paciente. |
@@ -112,10 +112,10 @@ Pontuação Total: 37
 | **HoraAvaliacaoI** | Data e Hora | Não | Armazena a hora inicial da avaliação. |
 | **HoraAvaliacaoF** | Data e Hora | Não | Armazena a hora final da avaliação (padrão: `[hoje]`). |
 | **PontuacaoTotal** | Texto | Sim | Armazena o escore total da avaliação. |
-| **Modificado** (`Modified`) | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora da última alteração do registro. |
-| **Criado** (`Created`) | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora de criação do registro. |
-| **Criado por** (`Author`) | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que criou o registro. |
-| **Modificado por** (`Editor`) | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que realizou a última edição. |
+| **Modificado** | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora da última alteração do registro. |
+| **Criado** | Data e Hora | Não | Metadado nativo do SharePoint com a data/hora de criação do registro. |
+| **Criado por** | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que criou o registro. |
+| **Modificado por** | Pessoa ou Grupo | Não | Metadado nativo do SharePoint com o usuário que realizou a última edição. |
 
 
 
